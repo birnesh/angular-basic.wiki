@@ -1,5 +1,10 @@
 # Angular Basics
-## installing angular cli
-```
-npm i -g @angular/cli
+## Basic Commands
+```python
+npm i -g @angular/cli   # install angular cli
+
+ng --version # Getting angular version
+
+ng new <App-Name> # creating a new angular app
+ 
 ```
